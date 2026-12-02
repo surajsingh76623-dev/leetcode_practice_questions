@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0231-power-of-two) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0074-search-a-2d-matrix) |
 | [0128-longest-consecutive-sequence](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0136-single-number) |
