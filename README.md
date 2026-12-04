@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0912-sort-an-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0142-linked-list-cycle-ii) |
@@ -259,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0023-merge-k-sorted-lists) |
 | [0912-sort-an-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Matrix
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
@@ -282,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0912-sort-an-array) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/surajsingh76623-dev/leetcode_practice_questions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
